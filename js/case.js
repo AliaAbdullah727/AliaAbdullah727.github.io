@@ -1,0 +1,1 @@
+const r=document.documentElement;try{r.dataset.theme=localStorage.getItem('theme')||'light'}catch{};document.querySelector('#case-theme').onclick=()=>{r.dataset.theme=r.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch{}};
